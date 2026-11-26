@@ -74,21 +74,6 @@ Não é necessário instalar nenhuma dependência.
    - Dê um duplo clique no arquivo `index.html`, **ou**
    - Abra a pasta no VS Code e clique em **Go Live** (Live Server).
 
-## 📁 Estrutura do projeto
-
-```
-nikel/
-├── index.html        # Página principal
-├── css/
-│   └── style.css     # Estilos da aplicação
-├── js/
-│   └── script.js     # Lógica da aplicação
-├── assets/           # Imagens e ícones
-└── README.md         # Documentação
-```
-
-> Adapte a estrutura de acordo com as pastas e arquivos do seu projeto.
-
 ## 🧭 Como usar
 
 1. Abra o aplicativo no navegador.
