@@ -12,7 +12,6 @@ Desenvolvido com **HTML**, **CSS** e **JavaScript** puro, sem frameworks.
 - [Funcionalidades](#-funcionalidades)
 - [Tecnologias utilizadas](#-tecnologias-utilizadas)
 - [Como executar](#-como-executar)
-- [Estrutura do projeto](#-estrutura-do-projeto)
 - [Como usar](#-como-usar)
 - [Melhorias futuras](#-melhorias-futuras)
 - [Contribuindo](#-contribuindo)
