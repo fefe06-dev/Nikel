@@ -34,8 +34,6 @@ O Nikel nasceu da necessidade de ter uma ferramenta leve e fácil de usar para g
 - ✅ Remoção de lançamentos
 - ✅ Interface responsiva (desktop e mobile)
 
-> Ajuste a lista acima conforme as funcionalidades que o seu projeto realmente possui.
-
 ## 🛠 Tecnologias utilizadas
 
 | Tecnologia | Uso |
